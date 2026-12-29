@@ -168,6 +168,17 @@ function Index() {
                 <dt className="text-muted-foreground">Phone</dt>
                 <dd className="text-foreground">+44 0755 767 2909</dd>
               </div>
+              <div className="flex flex-col gap-1 sm:flex-row sm:justify-between">
+                <dt className="text-muted-foreground">Email</dt>
+                <dd>
+                  <a
+                    href="mailto:info@siestacafewindsor.co.uk"
+                    className="text-foreground underline-offset-4 hover:underline"
+                  >
+                    info@siestacafewindsor.co.uk
+                  </a>
+                </dd>
+              </div>
             </dl>
           </article>
         </div>
@@ -288,6 +299,12 @@ function Index() {
               className="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-black/30 transition-all hover:scale-105"
             >
               Call +44 0755 767 2909
+            </a>
+            <a
+              href="mailto:info@siestacafewindsor.co.uk"
+              className="inline-flex items-center justify-center rounded-full border-2 border-primary px-7 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+            >
+              Email us
             </a>
           </div>
         </div>

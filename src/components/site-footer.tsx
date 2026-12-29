@@ -27,6 +27,10 @@ export function SiteFooter({ showHomeLink = false }: SiteFooterProps) {
               Windsor SL4 1LD
               <br />
               +44 0755 767 2909
+              <br />
+              <a href="mailto:info@siestacafewindsor.co.uk" className="hover:text-foreground">
+                info@siestacafewindsor.co.uk
+              </a>
             </p>
             <p className="mt-3 leading-relaxed">
               Siesta Bistro Ltd
@@ -61,7 +65,7 @@ export function SiteFooter({ showHomeLink = false }: SiteFooterProps) {
             </h3>
             <p className="mt-3 leading-relaxed">
               This website does not collect any personal data. Contact is by
-              phone only, so no personal information is stored or shared
+              phone or email, so no personal information is stored or shared
               online. No cookies or tracking tools are used.
             </p>
             <p className="mt-3 leading-relaxed">
