@@ -300,12 +300,9 @@ function Index() {
             >
               Call +44 0755 767 2909
             </a>
-            <a
-              href="mailto:info@siestacafewindsor.co.uk"
-              className="inline-flex items-center justify-center rounded-full border-2 border-primary px-7 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
-            >
-              Email us
-            </a>
+            <span className="inline-flex max-w-full cursor-text select-all items-center justify-center rounded-full border-2 border-primary px-7 py-3 text-sm font-semibold text-primary">
+              info@siestacafewindsor.co.uk
+            </span>
           </div>
         </div>
       </section>
